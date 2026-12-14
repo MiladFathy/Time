@@ -1,0 +1,8 @@
+{
+  "name": "Jalali Timepiece",
+  "description": "An elegant, high-quality analog clock displaying the current Persian date and the exact elapsed time since 24 Aban 1376.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
